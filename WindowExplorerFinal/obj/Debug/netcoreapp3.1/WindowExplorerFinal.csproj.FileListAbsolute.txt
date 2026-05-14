@@ -1,0 +1,15 @@
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.csprojAssemblyReference.cache
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.csproj.GenerateResource.cache
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.AssemblyInfoInputs.cache
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.AssemblyInfo.cs
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.csproj.CoreCompileInputs.cache
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.exe
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.deps.json
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.runtimeconfig.json
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.runtimeconfig.dev.json
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.dll
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\bin\Debug\netcoreapp3.1\WindowExplorerFinal.pdb
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.Form1.resources
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.dll
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.pdb
+D:\cnz\WindowExplorerFinal\WindowExplorerFinal\obj\Debug\netcoreapp3.1\WindowExplorerFinal.genruntimeconfig.cache
